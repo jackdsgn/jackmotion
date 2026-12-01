@@ -43,7 +43,7 @@ function mediaEl(m){
   const all=PROJECTS.flatMap(p=>p.media);
   const byV=Object.fromEntries(all.filter(m=>m.v).map(m=>[m.v,m]));
   // vídeos mais recentes primeiro; cada coluna mistura 2 novos com 2 do acervo
-  const NEW=['guarana','localiza','nido','stories-pasta','lmads','verdi','guarana-v','stories','lmads-b','rascunho','uec'].map(v=>byV[v]).filter(Boolean);
+  const NEW=['guarana','localiza','stories-pasta','uec','nido','lmads','verdi','guarana-v','stories','lmads-b','rascunho'].map(v=>byV[v]).filter(Boolean);
   const OLD=['blackemp-v','finjack','informei','blipsv2','breno','blackemp','acredita','cut120','vuze','saas','flatbed','ideal'].map(v=>byV[v]).filter(Boolean);
   const wall=document.getElementById('wall');
   const durs=[70,52,84,60,76,58,90,66];
