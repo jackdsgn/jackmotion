@@ -53,9 +53,9 @@ function mediaEl(m){
 
 /* ---- ambiente de projetos: fileiras em velocidades diferentes ---- */
 const ROWS=[
-  {h:'s',dir:-1,speed:38,items:[['blips-black',0],['nido-imoveis',0],['findata',0],['informei',0],['rubra',0],['saas-together',0],['ideal-cut120',0]]},
-  {h:'l',dir:1,speed:26,items:[['lopes-motion-stories',0],['fin-jack',0],['blips-black',1],['blips-vuze',0],['rubra',1],['escola-do-breno',0],['lopes-motion-anuncio',0],['blips-acredita',0],['ideal-flatbed',0],['blips-i1600',0]]},
-  {h:'s',dir:-1,speed:46,items:[['ideal-marca',0],['rascunho-vs-final',0],['esmi',0],['voce-sabia',0],['esmi',1],['apresentacao-jack',0],['lopes-motion-anuncio',1]]},
+  {h:'s',dir:-1,speed:38,items:[['guarana-mineiro-black',0],['blips-black',0],['nido-imoveis',0],['findata',0],['informei',0],['rubra',0],['saas-together',0],['ideal-cut120',0]]},
+  {h:'l',dir:1,speed:26,items:[['lopes-motion-stories',0],['fin-jack',0],['blips-black',1],['blips-vuze',0],['localiza-chegar-la',0],['rubra',1],['escola-do-breno',0],['lopes-motion-anuncio',0],['blips-acredita',0],['ideal-flatbed',0],['guarana-mineiro-black',1],['blips-i1600',0]]},
+  {h:'s',dir:-1,speed:46,items:[['ideal-marca',0],['rascunho-vs-final',0],['esmi',0],['voce-sabia',0],['verdi-quarta-verde',0],['esmi',1],['apresentacao-jack',0],['lopes-motion-anuncio',1]]},
 ];
 const rowsEl=document.getElementById('rows');const rowState=[];
 ROWS.forEach(r=>{
