@@ -41,11 +41,15 @@ function mediaEl(m){
 /* ---- parede do hero ---- */
 (function(){
   const all=PROJECTS.flatMap(p=>p.media);
+  const byV=Object.fromEntries(all.filter(m=>m.v).map(m=>[m.v,m]));
+  // vídeos mais recentes primeiro; cada coluna mistura 2 novos com 2 do acervo
+  const NEW=['guarana','localiza','nido','stories-pasta','lmads','verdi','guarana-v','stories','lmads-b','rascunho'].map(v=>byV[v]).filter(Boolean);
+  const OLD=['blackemp-v','finjack','informei','blipsv2','breno','blackemp','acredita','cut120','vuze','saas','flatbed','ideal'].map(v=>byV[v]).filter(Boolean);
   const wall=document.getElementById('wall');
   const durs=[70,52,84,60,76,58,90,66];
   for(let c=0;c<8;c++){
     const col=document.createElement('div');col.className='col'+(c%2?' down':'');col.style.setProperty('--d',durs[c]+'s');
-    const set=[0,1,2,3].map(k=>all[(c*5+k*3)%all.length]);
+    const set=[NEW[c%NEW.length],OLD[(c*3)%OLD.length],NEW[(c+4)%NEW.length],OLD[(c*3+1)%OLD.length]];
     [...set,...set].forEach(m=>{const t=document.createElement('div');t.className='tile';t.style.aspectRatio=m.ar;t.appendChild(mediaEl(m));col.appendChild(t)});
     wall.appendChild(col);
   }
